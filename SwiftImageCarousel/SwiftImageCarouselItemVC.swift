@@ -54,6 +54,7 @@ public class SwiftImageCarouselItemVC: UIViewController {
     override public func prepare(for segue: UIStoryboardSegue, sender: Any?) {
         if segue.identifier == "showGalleryVC" {
             if let scrollableGalleryVC = segue.destination as? GalleryVC {
+                scrollableGalleryVC.modalPresentationStyle = .fullScreen
                 scrollableGalleryVC.pageIndicatorIndex = itemIndex
                 scrollableGalleryVC.contentImageURLs = contentImageURLs
                 scrollableGalleryVC.noImage = noImage

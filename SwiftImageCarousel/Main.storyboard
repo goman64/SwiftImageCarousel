@@ -58,7 +58,7 @@
         <!--GalleryVC-->
         <scene sceneID="pq9-i2-uwq">
             <objects>
-                <pageViewController storyboardIdentifier="GalleryVC" autoresizesArchivedViewToFullSize="NO" useStoryboardIdentifierAsRestorationIdentifier="YES" transitionStyle="scroll" navigationOrientation="horizontal" spineLocation="none" id="h2c-yw-7tI" customClass="GalleryVC" customModule="SwiftImageCarousel" customModuleProvider="target" sceneMemberID="viewController">
+                <pageViewController storyboardIdentifier="GalleryVC" autoresizesArchivedViewToFullSize="YES" useStoryboardIdentifierAsRestorationIdentifier="YES" transitionStyle="scroll" navigationOrientation="horizontal" spineLocation="none" id="h2c-yw-7tI" customClass="GalleryVC" customModule="SwiftImageCarousel" customModuleProvider="target" sceneMemberID="viewController">
                     <navigationItem key="navigationItem" id="1n6-Js-uzE"/>
                     <nil key="simulatedStatusBarMetrics"/>
                 </pageViewController>
