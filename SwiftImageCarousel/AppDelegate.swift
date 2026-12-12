@@ -8,14 +8,14 @@ import UIKit
 //  Copyright © 2016 Deyan Aleksandrov. All rights reserved.
 //
 
-public var imageCache = NSCache<NSString, UIImage>()
+@MainActor public let imageCache = NSCache<NSString, UIImage>()
 
-@UIApplicationMain
+@main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
 
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         
         imageCache.totalCostLimit = 500 // number of images cached
         imageCache.removeAllObjects()

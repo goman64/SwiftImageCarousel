@@ -12,7 +12,7 @@ import UIKit
 extension UIImageView {
     /// A couple of UIImageView extension methods used for dowloading an image async and and saving it to an image cache.
     /// The cache is used whenever possible so that another download initiation is avoided.
-    func downloadImageAsync(contentsOf url: String, withCompletion completion: @escaping (UIImage) -> Void) -> URLSessionDataTask? {
+    func downloadImageAsync(contentsOf url: String, withCompletion completion: @escaping @MainActor @Sendable (UIImage) -> Void) -> URLSessionDataTask? {
         if let url = URL(string: url) {
             let task = URLSession.shared.dataTask(with: url) { data, _, _ in
                 if let data = data, let image = UIImage(data: data) {
