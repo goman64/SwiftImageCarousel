@@ -75,7 +75,7 @@ class GalleryVC: UIPageViewController {
         super.viewDidLayoutSubviews()
         for view in self.view.subviews {
             if view is UIScrollView {
-                view.frame = UIScreen.main.bounds
+                view.frame = self.view.bounds
             } else if view is UIPageControl {
                 view.backgroundColor = .clear
             }

@@ -6,9 +6,9 @@ s.description = "You are a swift developer and you want to implement a carousel 
 s.authors    = { "Deyan Aleksandrov" => "deyanaaleksandrov@gmail.com", "Gavril Tonev" => "gtonev@centroida.co" }
 s.homepage     = "https://github.com/Centroida/SwiftImageCarousel"
 s.license      = "MIT"
-s.platform     = :ios, "9"
+s.platform     = :ios, "15.0"
 s.source       = { :git => "https://github.com/Centroida/SwiftImageCarousel.git", :tag => "#{s.version}" }
 s.source_files = "SwiftImageCarousel", "SwiftImageCarousel/**/*.{h,m,swift}"
 s.resources = ["SwiftImageCarousel/**/*.storyboard", "SwiftImageCarousel/**/Assets.xcassets" ]
-s.pod_target_xcconfig = { 'SWIFT_VERSION' => '3' }
+s.pod_target_xcconfig = { 'SWIFT_VERSION' => '6' }
 end

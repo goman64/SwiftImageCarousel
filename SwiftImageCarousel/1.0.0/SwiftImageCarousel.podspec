@@ -8,10 +8,10 @@ All it needs from you is to supply it with valid image URLs and it is good to go
 s.authors    = { "Deyan Aleksandrov" => "deyanaaleksandrov@gmail.com", "Gavril Tonev" => "gtonev@centroida.co" }
 s.homepage     = "https://github.com/Centroida/SwiftImageCarousel"
 s.license      = "MIT"
-s.platform     = :ios, "10"
+s.platform     = :ios, "15"
 s.source       = { :git => "https://github.com/Centroida/SwiftImageCarousel.git", :tag => "1.0.0" }
 s.source_files = "SwiftImageCarousel", "SwiftImageCarousel/**/*.{h,m,swift}"
 s.resource = "SwiftImageCarousel/SwiftImageCarousel/Images.xcassets/no_image.imageset/no_image.png"
 s.resources = ["SwiftImageCarousel/**/*.{storyboard}"]
-s.pod_target_xcconfig = { 'SWIFT_VERSION' => '3' }
+s.pod_target_xcconfig = { 'SWIFT_VERSION' => '6' }
 end
